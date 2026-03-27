@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+
+  # PostgreSQL Database
+  postgres:
+    image: postgres:15
+    container_name: quickbite-db
+    environment:
+      POSTGRES_DB: quickbite_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres123
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  # Spring Boot App
+  app:
+    build: .
+    container_name: quickbite-app
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/quickbite_db
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: postgres123
+      JWT_SECRET: quickbite_super_secret_key_jo_bahut_lamba_ho_32chars
+      JWT_EXPIRATION: 86400000
+    depends_on:
+      - postgres
+
+volumes:
+  postgres_data:
