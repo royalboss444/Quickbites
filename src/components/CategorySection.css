@@ -1,0 +1,69 @@
+/* ===== 3D NEON CATEGORIES ===== */
+.category-section {
+  padding: 60px 20px;
+  background: #0d0d20;
+}
+
+.section-title {
+  color: #fff;
+  margin-bottom: 5px;
+}
+
+.section-subtitle {
+  color: #666;
+  margin-bottom: 30px;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 20px;
+}
+
+.category-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* 3D Neon Border on Hover */
+.category-card::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ff3366, #00d2ff, #ff3366);
+  background-size: 300% 300%;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  animation: borderRotate 4s linear infinite;
+}
+
+@keyframes borderRotate {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+
+.category-card:hover::before { opacity: 1; }
+
+.category-card:hover {
+  transform: translateY(-8px) scale(1.05);
+  box-shadow: 0 15px 40px rgba(255, 51, 102, 0.2);
+}
+
+.category-card:active { transform: translateY(-2px) scale(0.97); }
+
+.category-emoji { transition: all 0.4s ease; filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3)); }
+.category-card:hover .category-emoji { transform: scale(1.2) rotate(-5deg); filter: drop-shadow(0 6px 15px rgba(255, 51, 102, 0.3)); }
+
+.category-name { color: #ccc; transition: color 0.3s; }
+.category-card:hover .category-name { color: #ff3366; }
+
+/* Add missing styles */
+.section-title { font-size: 28px; font-weight: 800; }
+.category-card { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 28px 15px; cursor: pointer; position: relative; overflow: hidden; }
+.category-card::after { content: ''; position: absolute; inset: 1px; border-radius: 17px; background: #0d0d20; z-index: -1; }
+.category-emoji { font-size: 42px; }
+.category-name { font-size: 14px; font-weight: 700; }
