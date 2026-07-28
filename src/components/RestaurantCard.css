@@ -1,0 +1,75 @@
+/* ===== 3D NEON RESTAURANT CARD ===== */
+.restaurant-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+  transition: all 0.4s ease;
+}
+
+/* 3D Animated Border */
+.restaurant-card::before {
+  content: '';
+  position: absolute;
+  inset: -2px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #ff3366, #00d2ff, #ff3366);
+  background-size: 300% 300%;
+  opacity: 0;
+  animation: cardBorderRotate 6s linear infinite;
+}
+
+@keyframes cardBorderRotate {
+  from { background-position: 0% 50%; }
+  to { background-position: 100% 50%; }
+}
+
+.restaurant-card:hover::before { opacity: 1; }
+
+.restaurant-card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 60px rgba(255, 51, 102, 0.15);
+}
+
+.restaurant-card:active {
+  transform: translateY(-3px) scale(0.98);
+}
+
+.restaurant-image-container {
+  height: 180px;
+}
+
+.restaurant-card:hover .restaurant-image {
+  transform: scale(1.1);
+  filter: brightness(0.8);
+}
+
+.featured-badge {
+  background: linear-gradient(135deg, #ffd700, #ffaa00);
+  color: #333;
+}
+
+.delivery-fee-badge {
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+}
+
+.restaurant-name { color: #fff; }
+.restaurant-cuisine { color: #777; }
+.restaurant-rating { background: rgba(46, 125, 50, 0.2); color: #4caf50; border: 1px solid rgba(46, 125, 50, 0.3); }
+.star-icon { fill: #4caf50; }
+.restaurant-time, .restaurant-min-order { color: #888; }
+.meta-dot { color: #444; }
+
+/* Add missing styles */
+.restaurant-card { overflow: hidden; text-decoration: none; display: block; position: relative; }
+.restaurant-card::after { content: ''; position: absolute; inset: 1px; border-radius: 17px; background: #0d0d20; z-index: -1; }
+.restaurant-image-container { position: relative; overflow: hidden; }
+.restaurant-image { width: 100%; height: 100%; object-fit: cover; transition: all 0.5s ease; }
+.featured-badge { position: absolute; top: 10px; left: 10px; padding: 4px 12px; border-radius: 20px; font-size: 10px; font-weight: 700; }
+.delivery-fee-badge { position: absolute; bottom: 10px; left: 10px; padding: 5px 11px; border-radius: 18px; font-size: 11px; font-weight: 600; }
+.restaurant-info { padding: 14px; }
+.restaurant-name { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+.restaurant-cuisine { font-size: 12px; margin-bottom: 10px; }
+.restaurant-meta { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+.restaurant-rating { display: flex; align-items: center; gap: 4px; padding: 4px 8px; border-radius: 7px; font-size: 12px; font-weight: 700; }
+.restaurant-time, .restaurant-min-order { display: flex; align-items: center; gap: 4px; font-size: 12px; font-weight: 500; }
