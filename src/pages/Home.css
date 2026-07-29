@@ -1,0 +1,136 @@
+.home {
+  min-height: 100vh;
+  background: #08070e;
+}
+
+.section-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #fffaf0;
+  margin-bottom: 6px;
+}
+
+.section-subtitle {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 28px;
+}
+
+/* Offers */
+.offers-section {
+  padding: 50px 20px;
+  background: #0b0a14;
+}
+
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.offer-card {
+  background: rgba(201, 160, 78, 0.05);
+  border: 1px solid rgba(201, 160, 78, 0.12);
+  border-radius: 18px;
+  padding: 18px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.offer-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(201, 160, 78, 0.10);
+}
+
+.offer-left {
+  flex-shrink: 0;
+}
+
+.offer-discount {
+  display: inline-block;
+  background: linear-gradient(135deg, #c9a04e, #f5d77a);
+  color: #08070e;
+  font-size: 13px;
+  font-weight: 800;
+  padding: 12px 14px;
+  border-radius: 12px;
+  min-width: 90px;
+  text-align: center;
+}
+
+.offer-right {
+  flex: 1;
+}
+
+.offer-desc {
+  font-size: 13px;
+  color: #ddd;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.offer-code-box {
+  font-size: 12px;
+  color: #aaa;
+  margin-bottom: 5px;
+}
+
+.offer-code-box span {
+  background: rgba(201, 160, 78, 0.12);
+  color: #c9a04e;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-weight: 700;
+  margin-left: 6px;
+  border: 1px dashed rgba(201, 160, 78, 0.25);
+}
+
+.offer-min-order {
+  font-size: 12px;
+  color: #777;
+}
+
+/* Restaurants */
+.restaurants-section {
+  padding: 55px 20px;
+  background: #08070e;
+}
+
+.restaurants-section:nth-child(even) {
+  background: #0b0a14;
+}
+
+.restaurants-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+@media (max-width: 992px) {
+  .offers-grid,
+  .restaurants-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 576px) {
+  .offers-grid,
+  .restaurants-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title {
+    font-size: 22px;
+  }
+
+  .offer-card {
+    padding: 15px;
+  }
+}
