@@ -1,0 +1,33 @@
+/* Custom Cursor - isse poora app premium lagega */
+.cursor-dot,
+.cursor-ring {
+  position: fixed;
+  top: 0;
+  left: 0;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  z-index: 9999;
+  pointer-events: none;
+  transition: transform 0.2s ease-out, width 0.2s ease-out, height 0.2s ease-out, border-color 0.2s ease;
+}
+
+.cursor-dot {
+  width: 8px;
+  height: 8px;
+  background-color: #c9a04e;
+}
+
+.cursor-ring {
+  width: 35px;
+  height: 35px;
+  border: 2px solid rgba(201, 160, 78, 0.5);
+  transition-duration: 0.3s;
+}
+
+/* Jab link ya button pe hover ho */
+.cursor-ring.pointer {
+  width: 25px;
+  height: 25px;
+  border-color: #f5d77a;
+  background-color: rgba(201, 160, 78, 0.2);
+}
