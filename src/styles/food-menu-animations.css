@@ -1,0 +1,303 @@
+/* 3D Animated Food Menu Cards with Premium Color Palette */
+
+/* Premium Modern Color Palette - Designer's Choice */
+.food-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 20px;
+  transform-style: preserve-3d;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+  box-shadow: 0 10px 40px rgba(102, 126, 234, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+.food-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(45deg, 
+    rgba(255, 107, 107, 0.1) 0%, 
+    rgba(255, 230, 109, 0.1) 50%, 
+    rgba(78, 205, 196, 0.1) 100%);
+  z-index: 1;
+}
+
+.food-card:hover {
+  transform: translateY(-15px) rotateX(5deg) rotateY(5deg);
+  box-shadow: 0 25px 60px rgba(102, 126, 234, 0.6);
+}
+
+.food-card:hover .food-image {
+  transform: scale(1.1) rotateZ(3deg);
+}
+
+.food-card:hover .food-name {
+  transform: translateY(-5px);
+  color: #fff;
+  text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.food-card:hover .food-price {
+  transform: scale(1.2);
+  color: #ffeb3b;
+  text-shadow: 0 3px 10px rgba(255, 235, 59, 0.5);
+}
+
+/* 3D Image Container */
+.food-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 2;
+}
+
+/* Floating Animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotateZ(0deg); }
+  25% { transform: translateY(-10px) rotateZ(1deg); }
+  75% { transform: translateY(-5px) rotateZ(-1deg); }
+}
+
+.food-card {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Pulse Animation for Bestseller */
+@keyframes pulse {
+  0%, 100% { 
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(255, 107, 107, 0.7);
+  }
+  50% { 
+    transform: scale(1.05);
+    box-shadow: 0 0 20px 10px rgba(255, 107, 107, 0);
+  }
+}
+
+.bestseller-badge {
+  animation: pulse 2s infinite;
+  background: linear-gradient(45deg, #ff6b6b, #ff8e53);
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+  box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+}
+
+/* Modern Typography with Foreign Style */
+.food-name {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #2c3e50;
+  transition: all 0.4s ease;
+  text-transform: capitalize;
+  letter-spacing: 0.5px;
+  position: relative;
+  z-index: 2;
+}
+
+.food-price {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  background: linear-gradient(45deg, #f093fb, #f5576c);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: all 0.4s ease;
+  position: relative;
+  z-index: 2;
+}
+
+/* Category Tags with Modern Colors */
+.category-tag {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  display: inline-block;
+  margin: 5px;
+  box-shadow: 0 3px 10px rgba(102, 126, 234, 0.3);
+  transition: all 0.3s ease;
+}
+
+.category-tag:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.5);
+}
+
+/* Veg/Non-Veg Indicators */
+.veg-indicator {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 5px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.veg-indicator.veg {
+  background: linear-gradient(45deg, #4caf50, #8bc34a);
+  animation: vegPulse 3s infinite;
+}
+
+.veg-indicator.non-veg {
+  background: linear-gradient(45deg, #f44336, #ff9800);
+  animation: nonVegPulse 3s infinite;
+}
+
+@keyframes vegPulse {
+  0%, 100% { box-shadow: 0 2px 8px rgba(76, 175, 80, 0.4); }
+  50% { box-shadow: 0 2px 15px rgba(76, 175, 80, 0.8); }
+}
+
+@keyframes nonVegPulse {
+  0%, 100% { box-shadow: 0 2px 8px rgba(244, 67, 54, 0.4); }
+  50% { box-shadow: 0 2px 15px rgba(244, 67, 54, 0.8); }
+}
+
+/* Add to Cart Button with 3D Effect */
+.add-to-cart-btn {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.23, 1, 0.320, 1);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+  position: relative;
+  overflow: hidden;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.add-to-cart-btn::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  transition: left 0.6s;
+}
+
+.add-to-cart-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(102, 126, 234, 0.5);
+}
+
+.add-to-cart-btn:hover::before {
+  left: 100%;
+}
+
+.add-to-cart-btn:active {
+  transform: translateY(-1px);
+}
+
+/* Loading Animation */
+@keyframes shimmer {
+  0% { background-position: -1000px 0; }
+  100% { background-position: 1000px 0; }
+}
+
+.loading .food-card {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 1000px 100%;
+  animation: shimmer 2s infinite;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .food-card {
+    margin: 10px;
+    transform: scale(0.95);
+  }
+  
+  .food-card:hover {
+    transform: scale(1) translateY(-10px);
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  .food-card {
+    background: linear-gradient(135deg, #2c3e50, #34495e);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  }
+  
+  .food-name {
+    color: #ecf0f1;
+  }
+}
+
+/* Special Effects for Different Categories - Dark Rich Colors */
+.pizza-card {
+  background: linear-gradient(135deg, #8b4513, #d2691e);
+  box-shadow: 0 10px 40px rgba(139, 69, 19, 0.4);
+}
+
+.pizza-card:hover {
+  box-shadow: 0 25px 60px rgba(139, 69, 19, 0.6);
+}
+
+.burger-card {
+  background: linear-gradient(135deg, #2c3e50, #34495e);
+  box-shadow: 0 10px 40px rgba(44, 62, 80, 0.4);
+}
+
+.burger-card:hover {
+  box-shadow: 0 25px 60px rgba(44, 62, 80, 0.6);
+}
+
+.biryani-card {
+  background: linear-gradient(135deg, #8b0000, #dc143c);
+  box-shadow: 0 10px 40px rgba(139, 0, 0, 0.4);
+}
+
+.biryani-card:hover {
+  box-shadow: 0 25px 60px rgba(139, 0, 0, 0.6);
+}
+
+.chinese-card {
+  background: linear-gradient(135deg, #4b0082, #8a2be2);
+  box-shadow: 0 10px 40px rgba(75, 0, 130, 0.4);
+}
+
+.chinese-card:hover {
+  box-shadow: 0 25px 60px rgba(75, 0, 130, 0.6);
+}
+
+.south-indian-card {
+  background: linear-gradient(135deg, #191970, #4169e1);
+  box-shadow: 0 10px 40px rgba(25, 25, 112, 0.4);
+}
+
+.south-indian-card:hover {
+  box-shadow: 0 25px 60px rgba(25, 25, 112, 0.6);
+}
+
+.rolls-card {
+  background: linear-gradient(135deg, #483d8b, #6a5acd);
+  box-shadow: 0 10px 40px rgba(72, 61, 139, 0.4);
+}
+
+.rolls-card:hover {
+  box-shadow: 0 25px 60px rgba(72, 61, 139, 0.6);
+}
