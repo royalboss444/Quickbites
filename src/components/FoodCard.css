@@ -1,0 +1,229 @@
+.food-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  background: rgba(25, 25, 40, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  margin-bottom: 1rem;
+}
+
+.food-info {
+  flex: 1;
+  padding-right: 1.5rem;
+}
+
+.veg-badge {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  display: inline-block;
+}
+
+.veg-badge.veg {
+  background-color: #2ecc71;
+  border-color: #27ae60;
+}
+
+.veg-badge.non-veg {
+  background-color: #e74c3c;
+  border-color: #c0392b;
+}
+
+.food-name {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.bestseller-tag {
+  background: rgba(243, 156, 18, 0.15);
+  color: #f39c12;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.food-price {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #ff3366;
+  margin-bottom: 0.5rem;
+}
+
+.food-desc {
+  font-size: 0.9rem;
+  color: #a0a0b0;
+  line-height: 1.4;
+  margin-bottom: 0.8rem;
+}
+
+.category-pill {
+  font-size: 0.75rem;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ccc;
+  padding: 0.3rem 0.6rem;
+  border-radius: 20px;
+}
+
+.food-action {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 120px;
+  position: relative;
+}
+
+.food-img-wrapper {
+  width: 100%;
+  height: 100px;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: -15px;
+}
+
+.food-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.no-image-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #2a2a35, #1a1a25);
+  border: 2px dashed rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  color: #666;
+}
+
+.placeholder-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  opacity: 0.6;
+}
+
+.placeholder-text {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  opacity: 0.8;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #2a2a35 25%, #3a3a45 50%, #2a2a35 75%);
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+.cart-controls {
+  position: relative;
+  z-index: 2;
+  width: 100px;
+  background: #2a2a35;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  overflow: hidden;
+}
+
+.add-item-btn {
+  width: 100%;
+  padding: 0.6rem;
+  background: #ff3366;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  transition: background 0.2s;
+}
+
+.add-item-btn:hover {
+  background: #e62e5c;
+}
+
+.qty-selector {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  color: #333;
+}
+
+.qty-selector button {
+  background: transparent;
+  border: none;
+  padding: 0.6rem;
+  cursor: pointer;
+  color: #ff3366;
+  font-weight: bold;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qty-selector span {
+  font-weight: bold;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.customize-btn {
+  background: var(--bg-tertiary);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.customize-btn:hover {
+  background: var(--accent-color);
+  color: white;
+  border-color: var(--accent-color);
+  transform: scale(1.05);
+}
+
+/* Dark mode styles */
+body.dark .customize-btn {
+  background: var(--bg-tertiary);
+  border-color: var(--border-color);
+}
+
+body.dark .customize-btn:hover {
+  background: var(--accent-color);
+  border-color: var(--accent-color);
+}
