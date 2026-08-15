@@ -1,0 +1,261 @@
+/* ===== CART PAGE ===== */
+.cart-page {
+  min-height: 100vh;
+  background: #f5f5f5;
+  padding: 30px 20px;
+}
+
+.cart-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Header */
+.cart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.cart-header h1 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #333;
+}
+
+.back-btn-cart {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: none;
+  border: none;
+  color: #666;
+  font-size: 14px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.clear-cart-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  background: #fff0f0;
+  border: none;
+  color: #ff4444;
+  font-size: 13px;
+  cursor: pointer;
+  font-weight: 600;
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+.clear-cart-btn:hover {
+  background: #ffe0e0;
+}
+
+/* Layout */
+.cart-layout {
+  display: grid;
+  grid-template-columns: 1fr 350px;
+  gap: 25px;
+  align-items: start;
+}
+
+/* Cart Items Section */
+.cart-items-section {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.cart-restaurant-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #f0f0f0;
+  margin-bottom: 10px;
+}
+
+.cart-restaurant-icon {
+  font-size: 30px;
+  color: #ff6b35;
+}
+
+.cart-restaurant-info h3 {
+  font-size: 16px;
+  font-weight: 700;
+  color: #333;
+}
+
+.cart-restaurant-info p {
+  font-size: 13px;
+  color: #999;
+}
+
+/* Coupon */
+.cart-coupon {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px dashed #e0e0e0;
+}
+
+.cart-coupon input {
+  flex: 1;
+  padding: 10px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+
+.cart-coupon input:focus {
+  border-color: #ff6b35;
+}
+
+.cart-coupon button {
+  padding: 10px 20px;
+  background: #ff6b35;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.cart-coupon button:hover {
+  background: #e55a2b;
+}
+
+/* Summary */
+.cart-summary {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 90px;
+}
+
+.summary-title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  font-size: 14px;
+  color: #666;
+}
+
+.summary-row .free {
+  color: #2e7d32;
+  font-weight: 700;
+}
+
+.summary-row.total {
+  border-top: 2px solid #333;
+  margin-top: 10px;
+  padding-top: 15px;
+  font-size: 17px;
+  font-weight: 800;
+  color: #333;
+}
+
+.checkout-btn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  background: #ff6b35;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 700;
+  margin-top: 20px;
+  transition: background 0.3s;
+}
+
+.checkout-btn:hover {
+  background: #e55a2b;
+}
+
+.cart-note {
+  margin-top: 15px;
+  font-size: 12px;
+  color: #999;
+  text-align: center;
+  line-height: 1.5;
+}
+
+/* Empty Cart */
+.empty-cart {
+  min-height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.empty-cart-content {
+  text-align: center;
+}
+
+.empty-cart-icon {
+  font-size: 80px;
+  color: #ddd;
+  margin-bottom: 20px;
+}
+
+.empty-cart-content h2 {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.empty-cart-content p {
+  color: #999;
+  margin-bottom: 25px;
+}
+
+.browse-btn {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #ff6b35;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 700;
+  transition: background 0.3s;
+}
+
+.browse-btn:hover {
+  background: #e55a2b;
+}
+
+@media (max-width: 768px) {
+  .cart-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .cart-summary {
+    position: static;
+  }
+
+  .cart-header h1 {
+    font-size: 20px;
+  }
+}
