@@ -1,0 +1,203 @@
+/* ===== ORDER SUCCESS PAGE ===== */
+.order-success-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  padding: 20px;
+}
+
+.success-container {
+  max-width: 500px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Success Icon */
+.success-icon-wrapper {
+  margin-bottom: 25px;
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  background: #2e7d32;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36px;
+  color: white;
+  animation: bounceIn 0.6s ease;
+  box-shadow: 0 5px 20px rgba(46, 125, 50, 0.3);
+}
+
+@keyframes bounceIn {
+  0% { transform: scale(0); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.success-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.success-subtitle {
+  color: #888;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+/* Order Info Card */
+.order-info-card {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.order-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.order-info-row:last-child {
+  border-bottom: none;
+}
+
+.info-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #888;
+  font-size: 14px;
+}
+
+.info-value {
+  font-weight: 700;
+  color: #333;
+  font-size: 14px;
+}
+
+/* Tracking Steps */
+.tracking-steps {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.tracking-step {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 12px 0;
+  position: relative;
+}
+
+.tracking-step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  left: 9px;
+  top: 35px;
+  width: 2px;
+  height: 25px;
+  background: #e0e0e0;
+}
+
+.tracking-step.active:not(:last-child)::after {
+  background: #2e7d32;
+}
+
+.step-dot {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 3px solid #e0e0e0;
+  flex-shrink: 0;
+}
+
+.tracking-step.active .step-dot {
+  border-color: #2e7d32;
+  background: #2e7d32;
+}
+
+.step-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: #555;
+  display: block;
+}
+
+.tracking-step.active .step-title {
+  color: #2e7d32;
+}
+
+.step-time {
+  font-size: 12px;
+  color: #999;
+}
+
+/* Delivery Animation */
+.delivery-animation {
+  margin-bottom: 30px;
+}
+
+.delivery-bike {
+  font-size: 50px;
+  color: #ff6b35;
+  animation: drive 2s infinite ease-in-out;
+}
+
+@keyframes drive {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(30px); }
+}
+
+/* Actions */
+.success-actions {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.success-btn {
+  padding: 14px 30px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+  transition: all 0.3s;
+}
+
+.success-btn.primary {
+  background: #ff6b35;
+  color: white;
+}
+
+.success-btn.primary:hover {
+  background: #e55a2b;
+}
+
+.success-btn.secondary {
+  background: white;
+  color: #333;
+  border: 2px solid #e0e0e0;
+}
+
+.success-btn.secondary:hover {
+  border-color: #ff6b35;
+  color: #ff6b35;
+}
