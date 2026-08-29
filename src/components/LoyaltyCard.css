@@ -1,0 +1,480 @@
+/* ===== LOYALTY CARD 3D ===== */
+.loyalty-card-3d {
+  background: linear-gradient(135deg, #2d1b69, #0f3460);
+  border-radius: 16px;
+  padding: 16px;
+  position: relative;
+  overflow: hidden;
+  transform-style: preserve-3d;
+  transform: perspective(1000px) rotateX(0deg) rotateY(0deg);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 
+    0 16px 32px rgba(0, 0, 0, 0.4),
+    0 8px 16px rgba(0, 0, 0, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+  border: 2px solid #e94560;
+  max-width: 280px;
+  margin: 0 auto;
+}
+
+.card-glow {
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  right: -3px;
+  bottom: -3px;
+  background: linear-gradient(45deg, #ff6b35, #f7931e, #ff6b35, #fdc830);
+  border-radius: 20px;
+  z-index: -1;
+  opacity: 0.8;
+  filter: blur(12px);
+  animation: glow-pulse 2s ease-in-out infinite;
+}
+
+.loyalty-card-3d:hover {
+  transform: perspective(1000px) rotateX(2deg) rotateY(-2deg) translateY(-8px);
+  box-shadow: 
+    0 30px 60px rgba(0, 0, 0, 0.5),
+    0 15px 30px rgba(0, 0, 0, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  border-color: #fdc830;
+}
+
+/* ===== HEADER SECTION ===== */
+.loyalty-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 10px;
+}
+
+.loyalty-tier {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  backdrop-filter: blur(10px);
+  min-width: 70px;
+  transform-style: preserve-3d;
+  transition: all 0.3s ease;
+  border: 2px solid #fdc830;
+  box-shadow: 
+    0 4px 8px rgba(255, 107, 53, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.loyalty-tier:hover {
+  transform: translateZ(6px) scale(1.02);
+  box-shadow: 
+    0 8px 16px rgba(255, 107, 53, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+  border-color: #fdc830;
+}
+
+.tier-icon {
+  font-size: 24px;
+  margin-bottom: 4px;
+  line-height: 1;
+  filter: drop-shadow(0 2px 4px rgba(255, 107, 53, 0.8));
+  animation: icon-float 3s ease-in-out infinite;
+}
+
+.tier-name {
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.loyalty-points {
+  text-align: center;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  border-radius: 10px;
+  padding: 10px;
+  border: 2px solid #fdc830;
+  backdrop-filter: blur(5px);
+  box-shadow: 
+    0 4px 8px rgba(255, 107, 53, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.15);
+}
+
+.points-number {
+  display: block;
+  font-size: 24px;
+  font-weight: 900;
+  color: #fff;
+  line-height: 1;
+  margin-bottom: 2px;
+  text-shadow: 0 2px 4px rgba(255, 107, 53, 0.8);
+  animation: number-glow 2s ease-in-out infinite alternate;
+}
+
+.points-label {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.9);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  font-weight: 600;
+}
+
+/* ===== BENEFITS SECTION ===== */
+.loyalty-benefits {
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #fdc830;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  text-shadow: 0 2px 4px rgba(253, 200, 48, 0.5);
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.benefit-card {
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  border: 2px solid #fdc830;
+  border-radius: 8px;
+  padding: 8px 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transform-style: preserve-3d;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(5px);
+  box-shadow: 
+    0 4px 8px rgba(255, 107, 53, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.benefit-card:hover {
+  transform: translateZ(4px) translateY(-2px);
+  border-color: #fdc830;
+  box-shadow: 
+    0 8px 16px rgba(255, 107, 53, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.benefit-icon-wrapper {
+  font-size: 18px;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  animation: icon-pulse 2s ease-in-out infinite;
+}
+
+.benefit-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.benefit-label {
+  font-size: 8px;
+  color: rgba(255, 255, 255, 0.8);
+  text-transform: uppercase;
+  letter-spacing: 0.2px;
+  font-weight: 600;
+}
+
+.benefit-value {
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== STREAK SECTION ===== */
+.loyalty-streak-section {
+  margin-bottom: 12px;
+}
+
+.streak-card {
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  border: 2px solid #fdc830;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  backdrop-filter: blur(5px);
+  position: relative;
+  overflow: hidden;
+  box-shadow: 
+    0 4px 8px rgba(255, 107, 53, 0.4),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.streak-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+  animation: fire-sweep 3s linear infinite;
+}
+
+.streak-fire {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.streak-icon {
+  font-size: 24px;
+  filter: drop-shadow(0 2px 4px rgba(255, 107, 53, 0.8));
+  animation: fire-flicker 1.5s ease-in-out infinite alternate;
+}
+
+.fire-animation {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 28px;
+  height: 28px;
+  background: radial-gradient(circle, rgba(255, 107, 53, 0.4), transparent);
+  border-radius: 50%;
+  animation: fire-glow 2s ease-in-out infinite;
+}
+
+.streak-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.streak-number {
+  font-size: 18px;
+  font-weight: 800;
+  color: #fff;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.streak-label {
+  font-size: 9px;
+  color: rgba(255, 255, 255, 0.9);
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  font-weight: 600;
+}
+
+/* ===== PROGRESS SECTION ===== */
+.loyalty-progress-section {
+  margin-bottom: 12px;
+}
+
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.progress-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+}
+
+.progress-fraction {
+  font-size: 11px;
+  font-weight: 700;
+  color: #fdc830;
+  text-shadow: 0 1px 2px rgba(253, 200, 48, 0.5);
+}
+
+.progress-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.progress-bar-3d {
+  flex: 1;
+  height: 8px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 6px;
+  overflow: hidden;
+  position: relative;
+  border: 2px solid #fdc830;
+  box-shadow: 
+    inset 0 2px 4px rgba(0, 0, 0, 0.3),
+    0 4px 8px rgba(255, 107, 53, 0.2);
+}
+
+.progress-fill-3d {
+  height: 100%;
+  background: linear-gradient(90deg, #ff6b35, #fdc830);
+  border-radius: 6px;
+  position: relative;
+  transition: width 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 0 0 20px rgba(255, 107, 53, 0.6);
+}
+
+.progress-shine {
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+  animation: shine-slide 2s linear infinite;
+}
+
+.progress-percentage {
+  font-size: 11px;
+  font-weight: 700;
+  color: #fdc830;
+  min-width: 30px;
+  text-align: right;
+  text-shadow: 0 1px 2px rgba(253, 200, 48, 0.5);
+}
+
+/* ===== BADGES SECTION ===== */
+.loyalty-badges-section {
+  margin-top: 12px;
+}
+
+.badges-container {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.badge-3d {
+  position: relative;
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, #ff6b35, #f7931e);
+  border: 2px solid #fdc830;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-style: preserve-3d;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(5px);
+  box-shadow: 
+    0 4px 8px rgba(255, 107, 53, 0.3),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.badge-3d:hover {
+  transform: translateZ(6px) scale(1.1) rotate(5deg);
+  border-color: #fdc830;
+  box-shadow: 
+    0 8px 16px rgba(255, 107, 53, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.2);
+}
+
+.badge-icon-3d {
+  font-size: 16px;
+  filter: drop-shadow(0 2px 4px rgba(255, 107, 53, 0.6));
+}
+
+.badge-glow {
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: radial-gradient(circle, rgba(255, 107, 53, 0.4), transparent);
+  border-radius: 8px;
+  opacity: 0;
+  animation: badge-glow-pulse 2s ease-in-out infinite;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.6; transform: scale(1); }
+  50% { opacity: 0.8; transform: scale(1.02); }
+}
+
+@keyframes icon-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-3px); }
+}
+
+@keyframes number-glow {
+  0% { text-shadow: 0 2px 8px rgba(201, 160, 78, 0.4); }
+  100% { text-shadow: 0 2px 16px rgba(201, 160, 78, 0.6); }
+}
+
+@keyframes icon-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+@keyframes fire-flicker {
+  0% { transform: scale(1) rotate(-2deg); }
+  50% { transform: scale(1.05) rotate(2deg); }
+  100% { transform: scale(1) rotate(-1deg); }
+}
+
+@keyframes fire-glow {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.2); }
+}
+
+@keyframes fire-sweep {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+@keyframes shine-slide {
+  0% { left: -100%; }
+  100% { left: 100%; }
+}
+
+@keyframes badge-glow-pulse {
+  0%, 100% { opacity: 0; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.1); }
+}
+
+/* ===== RESPONSIVE ===== */
+/* Responsive */
+@media (max-width: 768px) {
+  .loyalty-card {
+    padding: 15px;
+  }
+  
+  .loyalty-header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .badges-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
