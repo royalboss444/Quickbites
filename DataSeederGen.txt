@@ -1,0 +1,73 @@
+jdbcTemplate.execute("INSERT INTO menu_items (id, restaurant_id, name, price, description, category, is_veg, image, bestseller) VALUES " +
+"(101, 1, 'Margherita Pizza', 199, 'Classic cheese pizza with fresh basil and tomato sauce', 'Pizza', true, 'https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(102, 1, 'Farmhouse Pizza', 299, 'Loaded with capsicum, onion, tomato and olives', 'Pizza', true, 'https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(103, 1, 'Pepperoni Pizza', 349, 'Spicy pepperoni with rich mozzarella', 'Pizza', false, 'https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(104, 1, 'Paneer Tikka Pizza', 329, 'Indian style paneer tikka topping pizza', 'Pizza', true, 'https://images.unsplash.com/photo-1565299507177-b0ac66763828?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(105, 1, 'Veggie Supreme', 279, 'Loaded with fresh farm vegetables', 'Pizza', true, 'https://images.unsplash.com/photo-1511689660979-10d2b1aada49?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(106, 1, 'Cheese Burst Pizza', 359, 'Extra cheese stuffed crust pizza', 'Pizza', true, 'https://images.unsplash.com/photo-1548365328-9f547fb0953b?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(107, 1, 'Garlic Bread', 129, 'Crispy garlic bread with herbs', 'Sides', true, 'https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(108, 1, 'Cheesy Garlic Bread', 159, 'Garlic bread topped with melted cheese', 'Sides', true, 'https://images.unsplash.com/photo-1619535860434-ba1d8fa12536?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(109, 1, 'Pasta Alfredo', 249, 'Creamy white sauce pasta', 'Pasta', true, 'https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(110, 1, 'Red Sauce Pasta', 229, 'Tangy red sauce pasta with veggies', 'Pasta', true, 'https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(111, 1, 'Cold Coffee', 99, 'Chilled coffee with ice cream', 'Beverages', true, 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(112, 1, 'Chocolate Lava Cake', 119, 'Warm chocolate cake with molten center', 'Desserts', true, 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(201, 2, 'Classic Veg Burger', 129, 'Crispy veg patty with lettuce and mayo', 'Burgers', true, 'https://images.unsplash.com/photo-1585238342024-78d387f4a707?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(202, 2, 'Chicken Zinger', 199, 'Crispy chicken burger with spicy sauce', 'Burgers', false, 'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(203, 2, 'Cheese Burger', 179, 'Cheesy burger with onion rings', 'Burgers', true, 'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(204, 2, 'Double Patty Burger', 249, 'Double patty loaded burger', 'Burgers', false, 'https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(205, 2, 'Paneer Burger', 159, 'Paneer patty burger with spicy sauce', 'Burgers', true, 'https://images.unsplash.com/photo-1525059696034-4967a8e1dca2?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(206, 2, 'Smoky BBQ Burger', 219, 'BBQ sauce burger with crispy onions', 'Burgers', false, 'https://images.unsplash.com/photo-1550317138-10000687a72b?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(207, 2, 'French Fries', 99, 'Golden crispy fries', 'Sides', true, 'https://images.unsplash.com/photo-1576107232684-1279f390859f?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(208, 2, 'Peri Peri Fries', 119, 'Fries sprinkled with peri peri seasoning', 'Sides', true, 'https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(209, 2, 'Chicken Wings', 249, 'Spicy fried chicken wings', 'Sides', false, 'https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(210, 2, 'Veg Nuggets', 139, 'Crunchy veg nuggets', 'Sides', true, 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(211, 2, 'Chocolate Shake', 129, 'Thick chocolate milkshake', 'Beverages', true, 'https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(212, 2, 'Cold Drink', 59, 'Chilled fizzy beverage', 'Beverages', true, 'https://images.unsplash.com/photo-1581636625402-29b2a704ef13?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(301, 3, 'Butter Chicken', 299, 'Creamy tomato based chicken curry', 'Main Course', false, 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(302, 3, 'Paneer Butter Masala', 249, 'Rich and creamy paneer curry', 'Main Course', true, 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(303, 3, 'Dal Makhani', 199, 'Slow cooked black dal', 'Main Course', true, 'https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(304, 3, 'Kadhai Paneer', 239, 'Spicy paneer curry with capsicum', 'Main Course', true, 'https://images.unsplash.com/photo-1701579231349-d7459c6ce94d?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(305, 3, 'Shahi Paneer', 259, 'Rich cashew gravy paneer', 'Main Course', true, 'https://images.unsplash.com/photo-1666001107584-2761733d6c10?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(306, 3, 'Chicken Curry', 269, 'Traditional spicy chicken curry', 'Main Course', false, 'https://images.unsplash.com/photo-1596797038530-2c107aa7d7d4?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(307, 3, 'Butter Naan', 49, 'Soft naan with butter', 'Breads', true, 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(308, 3, 'Tandoori Roti', 25, 'Fresh tandoor roti', 'Breads', true, 'https://images.unsplash.com/photo-1626074353765-517a681e40be?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(309, 3, 'Jeera Rice', 139, 'Fragrant jeera rice', 'Rice', true, 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(310, 3, 'Chicken Biryani', 279, 'Aromatic chicken biryani', 'Rice', false, 'https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(311, 3, 'Gulab Jamun', 79, 'Soft gulab jamun (2 pcs)', 'Desserts', true, 'https://images.unsplash.com/photo-1605197161470-5f5b7f4dd6d6?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(312, 3, 'Lassi', 89, 'Refreshing sweet lassi', 'Beverages', true, 'https://images.unsplash.com/photo-1626200419199-391ae4be7a41?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(401, 4, 'Veg Hakka Noodles', 179, 'Stir fried noodles with vegetables', 'Noodles', true, 'https://images.unsplash.com/photo-1617093727343-374698b1b08d?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(402, 4, 'Chicken Hakka Noodles', 219, 'Chicken noodles tossed in wok', 'Noodles', false, 'https://images.unsplash.com/photo-1617622141573-1f2c291f3e5a?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(403, 4, 'Veg Fried Rice', 169, 'Wok tossed rice with veggies', 'Rice', true, 'https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(404, 4, 'Chicken Fried Rice', 199, 'Rice tossed with chicken and sauces', 'Rice', false, 'https://images.unsplash.com/photo-1633945274405-b6c8069047b0?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(405, 4, 'Spring Rolls', 149, 'Crispy veg spring rolls', 'Starters', true, 'https://images.unsplash.com/photo-1606525437817-0bed89e70383?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(406, 4, 'Chilli Paneer', 219, 'Paneer tossed in chilli sauce', 'Starters', true, 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(407, 4, 'Chicken Manchurian', 249, 'Indo-Chinese style chicken balls', 'Starters', false, 'https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(408, 4, 'Veg Manchurian', 199, 'Veg balls in manchurian sauce', 'Starters', true, 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(409, 4, 'Honey Chilli Potato', 159, 'Crispy potato in honey chilli sauce', 'Starters', true, 'https://images.unsplash.com/photo-1639744092507-8f7e6a2dff7f?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(410, 4, 'Schezwan Noodles', 209, 'Spicy schezwan noodles', 'Noodles', true, 'https://images.unsplash.com/photo-1626804475297-41608ea09aeb?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(411, 4, 'Momos', 139, 'Steamed veg momos', 'Starters', true, 'https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(412, 4, 'Lemon Ice Tea', 79, 'Refreshing iced tea', 'Beverages', true, 'https://images.unsplash.com/photo-1499638673689-79a0b5115d87?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(501, 5, 'Masala Dosa', 129, 'Crispy dosa filled with masala', 'Dosa', true, 'https://images.unsplash.com/photo-1630383249896-424e482df921?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(502, 5, 'Plain Dosa', 99, 'Classic crispy plain dosa', 'Dosa', true, 'https://images.unsplash.com/photo-1666001107584-2761733d6c10?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(503, 5, 'Mysore Masala Dosa', 149, 'Spicy mysore style dosa', 'Dosa', true, 'https://images.unsplash.com/photo-1668236543090-82eba5ee5976?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(504, 5, 'Idli Sambhar', 99, 'Soft idlis with sambhar', 'Idli', true, 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(505, 5, 'Medu Vada', 79, 'Crispy medu vada', 'Snacks', true, 'https://images.unsplash.com/photo-1626132647523-66f5bf380027?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(506, 5, 'Uttapam', 139, 'Soft uttapam with toppings', 'Dosa', true, 'https://images.unsplash.com/photo-1567337710282-00832b415979?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(507, 5, 'Rava Dosa', 149, 'Thin crispy rava dosa', 'Dosa', true, 'https://images.unsplash.com/photo-1645177628172-a94c1f96e6db?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(508, 5, 'Onion Dosa', 129, 'Dosa topped with onions', 'Dosa', true, 'https://images.unsplash.com/photo-1697534095523-4e4e2fcef5d7?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(509, 5, 'Curd Rice', 119, 'Cool and comforting curd rice', 'Rice', true, 'https://images.unsplash.com/photo-1704011982826-9f2f4042afe7?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(510, 5, 'Lemon Rice', 129, 'Tangy lemon flavored rice', 'Rice', true, 'https://images.unsplash.com/photo-1701579231349-d7459c6ce94d?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(511, 5, 'Filter Coffee', 59, 'Authentic south filter coffee', 'Beverages', true, 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(512, 5, 'Sweet Pongal', 99, 'Traditional sweet pongal', 'Desserts', true, 'https://images.unsplash.com/photo-1630409351217-bc4fa6422075?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(601, 6, 'Paneer Tikka Roll', 149, 'Grilled paneer in roomali roti', 'Rolls', true, 'https://images.unsplash.com/photo-1626700051175-6818013e1d4f?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(602, 6, 'Chicken Seekh Roll', 179, 'Seekh kebab roll with sauces', 'Rolls', false, 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(603, 6, 'Egg Roll', 99, 'Classic Kolkata style egg roll', 'Rolls', false, 'https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(604, 6, 'Aloo Tikki Roll', 89, 'Aloo tikki roll with chutney', 'Rolls', true, 'https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(605, 6, 'Paneer Mayo Wrap', 159, 'Creamy paneer wrap', 'Wraps', true, 'https://images.unsplash.com/photo-1528736235302-52922df5c122?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(606, 6, 'Chicken Cheese Wrap', 199, 'Chicken wrap with cheese', 'Wraps', false, 'https://images.unsplash.com/photo-1608039755401-742074f0548d?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(607, 6, 'Veg Chowmein Roll', 129, 'Noodles stuffed in a roll', 'Rolls', true, 'https://images.unsplash.com/photo-1611270634834-f34f13c5e3b0?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(608, 6, 'Double Egg Roll', 129, 'Roll loaded with double egg', 'Rolls', false, 'https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(609, 6, 'Soya Chaap Roll', 149, 'Spicy chaap roll', 'Rolls', true, 'https://images.unsplash.com/photo-1631515242808-497c3fbd3978?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(610, 6, 'Momos', 119, 'Steamed veg momos', 'Snacks', true, 'https://images.unsplash.com/photo-1625220194771-7ebdea0b70b9?auto=format&fit=crop&w=1400&q=90', true)" + ", " +
+"(611, 6, 'Cold Coffee', 89, 'Refreshing cold coffee', 'Beverages', true, 'https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=1400&q=90', false)" + ", " +
+"(612, 6, 'Brownie', 99, 'Chocolate brownie', 'Desserts', true, 'https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=1400&q=90', false)");
